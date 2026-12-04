@@ -44,12 +44,12 @@ Każda rodzina ransomware jest oceniana w 6 kategoriach:
 | **CryptoWall**   | wysoki            | wysoki            | niski             | globalny     | szyfrowanie          | wysoki            |
 | **CTB Locker**   | średni            | średni            | niski             | globalny     | szyfrowanie          | średni            |
 | **Locky**        | wysoki            | wysoki            | niski             | globalny     | szyfrowanie          | średni            |
-| **WannaCry**     | **bardzo wysoki** | wysoki            | **bardzo wysoki** | **globalny** | szyfrowanie          | **bardzo wysoki** |
-| **NotPetya**     | **katastrofalny** | **bardzo wysoki** | **wysoki**        | globalny     | destrukcja           | **bardzo wysoki** |
-| **REvil**        | wysoki            | **bardzo wysoki** | średni            | globalny     | wycieki              | wysoki            |
-| **Conti**        | wysoki            | **bardzo wysoki** | wysoki            | globalny     | wycieki              | wysoki            |
+| **WannaCry**     | bardzo wysoki     | wysoki            | bardzo wysoki     | globalny     | szyfrowanie          | bardzo wysoki     |
+| **NotPetya**     | katastrofalny     | bardzo wysoki     | wysoki            | globalny     | destrukcja           | bardzo wysoki     |
+| **REvil**        | wysoki            | bardzo wysoki     | średni            | globalny     | wycieki              | wysoki            |
+| **Conti**        | wysoki            | bardzo wysoki     | wysoki            | globalny     | wycieki              | wysoki            |
 | **BlackCat**     | wysoki            | wysoki            | średni            | globalny     | wycieki + triple     | wysoki            |
-| **LockBit**      | wysoki            | **bardzo wysoki** | wysoki            | globalny     | wycieki + automation | wysoki            |
+| **LockBit**      | wysoki            | bardzo wysoki     | wysoki            | globalny     | wycieki + automation | wysoki            |
 
 Legenda:
 - **bardzo wysoki** — wpływ krytyczny
