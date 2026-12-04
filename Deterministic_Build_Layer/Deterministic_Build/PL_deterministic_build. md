@@ -1,7 +1,30 @@
-# Deterministic Build Layer
+## 🔥 Co zawiera nowa sekcja *Deterministic Build*?
 
-Status: Draft
+### **1. Deterministic Environment**
+- brak zależności od zmiennych środowiskowych,  
+- brak ukrytych globalnych stanów,  
+- brak różnic między maszynami.
 
-This document is reserved for future SeedTools Enterprise documentation.
+### **2. Deterministic Toolchain**
+- Rustup toolchains muszą być identyczne,  
+- brak lokalnych patchy,  
+- brak niestandardowych kompilatorów.
 
-Content not yet published.
+### **3. Deterministic Dependencies**
+- `Cargo.lock` jest obowiązkowy,  
+- `cargo fetch` odbudowuje zależności w sposób powtarzalny,  
+- brak zależności z gałęzi Git bez commit hash.
+
+### **4. Deterministic Build Steps**
+- `cargo clean` → czyste środowisko,  
+- `cargo fetch` → deterministyczne zależności,  
+- `cargo build` → deterministyczny artefakt.
+
+### **5. Deterministic Reproducibility**
+- build na Twoim PC = build na innym PC,  
+- build w CI = build lokalny,  
+- build w przyszłości = build dziś.
+
+To jest fundament SeedTools — i teraz masz to w swojej dokumentacji rustup.
+
+---
