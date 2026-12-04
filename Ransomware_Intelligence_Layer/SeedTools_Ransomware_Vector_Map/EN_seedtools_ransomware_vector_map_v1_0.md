@@ -218,6 +218,5 @@ SeedTools Ransomware Vector Map v1.0 is:
 - a deterministic technical module,
 - Enterprise Architecture-compliant,
 - RX Series-related,
-- ready for publication in the SeedTools Enterprise repo.
 
 --
