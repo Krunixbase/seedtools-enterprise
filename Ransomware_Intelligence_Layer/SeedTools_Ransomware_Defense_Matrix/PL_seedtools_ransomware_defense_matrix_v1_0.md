@@ -1,4 +1,4 @@
-# **SeedTools Ransomware Defense Matrix v1.0 **
+# **SeedTools Ransomware Defense Matrix v1.0**
 *(SeedTools Enterprise — Deterministic Defense Strategy Module)*
 
 ## Cel modułu
