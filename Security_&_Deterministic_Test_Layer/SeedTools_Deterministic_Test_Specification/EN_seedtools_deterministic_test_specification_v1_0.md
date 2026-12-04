@@ -1,4 +1,4 @@
-# SeedTools Deterministic Test Specification
+# SeedTools & Deterministic Test Layer
 
 Status: Draft
 
