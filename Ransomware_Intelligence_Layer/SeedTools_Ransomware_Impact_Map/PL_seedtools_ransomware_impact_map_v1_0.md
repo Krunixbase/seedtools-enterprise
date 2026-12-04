@@ -1,4 +1,4 @@
-# **SeedTools Ransomware Impact Map v1.0 **
+# **SeedTools Ransomware Impact Map v1.0**
 *(SeedTools Enterprise — Ransomware Impact & Damage Analysis Module)*
 
 ## 🎯 Cel modułu
