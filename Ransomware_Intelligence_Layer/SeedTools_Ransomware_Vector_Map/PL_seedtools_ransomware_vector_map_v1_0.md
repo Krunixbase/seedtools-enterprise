@@ -1,5 +1,5 @@
-# **SeedTools Ransomware Vector Map v1.0 **  
-*(SeedTools Enterprise — Attack Vector Mapping Module)*
+# **SeedTools Ransomware Vector Map v1.0**  
+*(SeedTools Enterprise — moduł mapowania wektorów ataku)*
 
 ## 🎯 Cel modułu  
 SeedTools Ransomware Vector Map v1.0 jest **mapą wektorów ataku ransomware**, przedstawiającą:
