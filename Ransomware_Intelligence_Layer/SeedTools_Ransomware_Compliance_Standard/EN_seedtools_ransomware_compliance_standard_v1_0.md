@@ -1,4 +1,4 @@
-# SeedTools_Ransomware_Compliance_Standard
+# SeedTools Ransomware Compliance Standard
 
 Status: Draft 
 
