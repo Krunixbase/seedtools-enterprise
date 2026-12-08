@@ -178,6 +178,5 @@ SeedTools Ransomware Audit Checklist v1.0 is:
 - a complete ransomware audit checklist,
 - a deterministic module compliant with Enterprise Architecture,
 - linked to the RX Series,
-- ready for publication in the SeedTools Enterprise repo.
 
 --
