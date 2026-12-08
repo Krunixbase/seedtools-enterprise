@@ -1,5 +1,5 @@
-# **SeedTools Ransomware Family Atlas v1.0 **
-*(SeedTools Enterprise — Ransomware Lineage & Family Mapping Module)*
+# **SeedTools Ransomware Family Atlas v1.0**
+*(SeedTools Enterprise — moduł mapowania pochodzenia i rodziny oprogramowania ransomware)*
 
 ## 🎯 Cel modułu
 SeedTools Ransomware Family Atlas v1.0 jest **mapą rodową rodzin ransomware**, przedstawiającą:
