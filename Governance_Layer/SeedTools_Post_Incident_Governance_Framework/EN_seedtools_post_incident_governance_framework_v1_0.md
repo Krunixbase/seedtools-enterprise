@@ -165,6 +165,5 @@ SeedTools Post-Incident Governance Framework v1.0 is:
 - consistent with the Security Charter, Recovery Framework, and Compliance Standard,
 - a deterministic governance model,
 - compatible with the RX-Series and FA-Series,
-- ready for publication in the SeedTools Enterprise repo.
 
---
+---
