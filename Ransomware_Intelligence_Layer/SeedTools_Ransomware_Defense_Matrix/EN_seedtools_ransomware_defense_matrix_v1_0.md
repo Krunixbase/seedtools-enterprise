@@ -38,15 +38,18 @@ Each ransomware family is assessed across 8 defense dimensions:
 
 # **Section 2 — Defense Matrix (full table)**
 
-| Family | Prevention | Detection | Isolation | Data Protection | Recovery | Hardening | Monitoring | Response |
-|- ... medium | medium | high | high | medium | medium | extended |
-| **Locky** | high | high | medium | high | high | medium | high | extended |
-| **WannaCry** | critical | high | critical | high | medium | critical | high | critical |
-| **NotPetya** | critical | high | critical | low | none | critical | high | critical |
-| **REvil** | high | high | high | high | high | high | high | extended |
-| **Conti** | high | high | high | high | high | high | high | extended |
-| **BlackCat** | high | critical | high | high | high | critical | critical | extended |
-| **LockBit** | high | critical | high | high | high | critical | critical | extended |
+|      Family      | Prevention | Detection | Isolation | Data Protection | Recovery | Hardening | Monitoring | Response |
+| ---------------- | ---------- | --------- | --------- | --------------- | -------- | --------- | ---------- | -------- |
+| **CryptoLocker** |    high    |  medium   |   medium  |       high      |   high   |  medium   |   medium   | standard |
+|  **CryptoWall**  |    high    |   high    |   medium  |       high      |   high   |  medium   |    high    | extended |
+| **CTB Locker**   |    high    |  medium   |   medium  |       high      |   high   |  medium   |   medium   | extended |
+|    **Locky**     |    high    |   high    |   medium  |       high      |   high   |  medium   |    high    | extended |
+|   **WannaCry**   |   critical |   high    |  critical |       high      |  medium  |  critical |    high    | critical |
+|   **NotPetya**   |   critical |   high    |  critical |       low       |   none   |  critical |    high    | critical |
+|    **REvil**     |    high    |   high    |    high   |       high      |   high   |   high    |    high    | extended |
+|    **Conti**     |    high    |   high    |    high   |       high      |   high   |   high    |    high    | extended |
+|   **BlackCat**   |    high    | critical  |    high   |       high      |   high   |  critical |  critical  | extended |
+|   **LockBit**    |    high    | critical  |    high   |       high      |   high   | critical  |  critical  | extended |
 
 Legend:
 
