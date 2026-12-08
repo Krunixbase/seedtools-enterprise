@@ -69,7 +69,7 @@ Każda kategoria ma:
 ---
 
 # 🔵 3. FA‑001 — CTB Locker (2015)  
-*( Artefakt — pierwszy eksponat w historii SeedTools)*
+*(Mój Artefakt — pierwszy eksponat w historii SeedTools)*
 
 Exhibit zawiera:
 
