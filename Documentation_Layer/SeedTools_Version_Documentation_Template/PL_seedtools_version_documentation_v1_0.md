@@ -1,4 +1,4 @@
-# **SeedTools Version Documentation Template v1.0 **  
+# **SeedTools Version Documentation Template v1.0**  
 *(SeedTools Enterprise — Dokumentacja Wersji Modułów)*
 
 ## **🎯 Cel dokumentu**
