@@ -1,5 +1,5 @@
 # **SeedTools Forensic Gallery v1.0**
-*(SeedTools Enterprise — Forensic Visualization Module)*
+*(SeedTools Enterprise — Moduł wizualizacji śledczej)*
 
 ## 🎯 Cel modułu
 SeedTools Forensic Gallery v1.0 jest **centralną galerią eksponatów forensycznych**, incydentów ransomware, artefaktów technicznych oraz historycznych zapisów szyfrowania.
