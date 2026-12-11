@@ -1,5 +1,5 @@
 # **SeedTools Encryption Timeline v1.0**
-*(SeedTools Enterprise — Encryption Evolution Module)*
+*(SeedTools Enterprise — Moduł szyfrowania Ewolucji)*
 
 ## 🎯 Cel modułu
 SeedTools Encryption Timeline v1.0 jest **chronologiczną osią czasu technik szyfrowania ransomware**, prezentującą ewolucję algorytmów, metod, schematów i strategii stosowanych przez gangi ransomware w latach 2013–2024.
