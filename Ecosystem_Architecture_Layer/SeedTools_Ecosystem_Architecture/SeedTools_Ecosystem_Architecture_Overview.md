@@ -1,4 +1,4 @@
-# Enterprise Architecture Layer
+# Ecosystem Architecture Layer
 
 Status: Draft
 
