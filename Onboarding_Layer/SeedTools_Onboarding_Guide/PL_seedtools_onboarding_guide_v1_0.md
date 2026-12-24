@@ -1,4 +1,4 @@
-# SeedTools Onboarding Guide
+# Onboarding Layer
 
 Status: Draft
 
