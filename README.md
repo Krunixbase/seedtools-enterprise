@@ -2,13 +2,10 @@
   <img src="assets/seedtools-enterprise-social-preview.png" width="500">
 </p>
 
-<h1 align="center">SeedTools Enterprise</h1>
+<h2 align="center">Architecture Layers and Standards</h2>
 
 <p align="center">Documentation-first security framework focused on:</p>
   
-## **Architecture Layers and Standards**
-
----
 
 ### **1. Cargo Registry Layer**
 - deterministic Cargo registry snapshots  
